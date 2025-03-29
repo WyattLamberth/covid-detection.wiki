@@ -4,11 +4,14 @@ We use [`uv`](https://docs.astral.sh/uv/) as our package and environment manager
 
 ---
 
+## For installation instructions and more details:
+📖 [https://docs.astral.sh/uv/](https://docs.astral.sh/uv/)
+
 ## 🧰 How We Use `uv`
 
-- To **create** and **activate** a virtual environment:
+- To **create** and **activate** a virtual environment (the command used to create the project environment):
   ```bash
-  uv venv .venv
+  uv venv -p 3.9
   source .venv/bin/activate  # or .venv\Scripts\activate on Windows
   ```
 
@@ -17,10 +20,17 @@ We use [`uv`](https://docs.astral.sh/uv/) as our package and environment manager
   uv pip install -r requirements.txt
   ```
 
+- To **install a package by itself
+  ```bash
+  uv pip install package
+  ```
+
+- To **install multiple packages at once
+  ```bash
+  uv pip install package1 package2 package3
+  ```
+
 - To **freeze** current packages for reproducibility:
   ```bash
   uv pip freeze > requirements.txt
   ```
-
-For more details, refer to the official documentation:  
-📖 [https://docs.astral.sh/uv/](https://docs.astral.sh/uv/)
